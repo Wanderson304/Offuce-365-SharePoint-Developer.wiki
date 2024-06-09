@@ -23,6 +23,10 @@ Associado a [DEV-REACT](https://github.com/Wanderson304/Dev-React-/wiki/01-Forma
 02 - [SharePoint Framework SPFx from Zero to Hero | Get Hired](https://www.udemy.com/course/sharepoint-2019-development-from-zero-to-hero/?utm_source=adwords&utm_medium=udemyads&utm_campaign=WebDevelopment_v.PROF_la.EN_cc.BR_ti.8322&campaigntype=Search&portfolio=Brazil&language=EN&product=Course&test=&audience=DSA&topic=&priority=&utm_content=deal4584&utm_term=_._ag_108455848734_._ad_658067503101_._kw__._de_c_._dm__._pl__._ti_dsa-774930032289_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQjw0_WyBhDMARIsAL1Vz8sIHIZPziubZzjnLdUCmf_NHr1favNB8sUWKqtiRnFnTD-pQ_wMF7IaAqwcEALw_wcB&couponCode=2021PM25) <br>
 03 - [Mastering SharePoint Framework SPFx Development](https://www.udemy.com/course/sharepointframeworkspfxdevelopment/) <br>
 
+**Outros**
+
+[SharePoint Framework SPFx - Webparts customizadas, menus, apps SPA e muito mais.](https://www.youtube.com/watch?v=Kuo5O-I1KBk) <br>
+
 
 
 
