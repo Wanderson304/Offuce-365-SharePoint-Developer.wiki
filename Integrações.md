@@ -1,6 +1,6 @@
 **Integrações**
 
-[Doc Integração](Configurar a integração com o SharePoint) <br>
+[Doc Integração]() <br>
 
 [Integrating SAP data into SharePoint Online](https://www.youtube.com/watch?v=iqNXDH1QFIE) <br>
 [How To Link SharePoint With SAP](https://www.youtube.com/watch?v=PVpvQxt14eQ) <br>
