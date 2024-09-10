@@ -1,0 +1,8 @@
+**SharePoint Embedded**
+
+[Doc SharePoint Embedded](https://learn.microsoft.com/pt-br/sharepoint/dev/embedded/overview) <br>
+
+[Zero to Hero: Complete Tutorial on Building SharePoint Embedded Apps](https://www.youtube.com/watch?v=GbHX4ZEe5UY) <br>
+[Introducing SharePoint Embedded](https://www.youtube.com/watch?v=G76IufvQLnM&list=PLR9nK3mnD-OWEPzGtl8ApveeWi-YtGdIN) <br>
+
+
