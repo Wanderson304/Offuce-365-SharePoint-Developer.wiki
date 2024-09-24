@@ -19,6 +19,7 @@ Associado a [Microsoft-Grap](https://github.com/Wanderson304/Microsoft-Graph/wik
 00 - [Extend Microsoft SharePoint – Associate](https://learn.microsoft.com/en-us/training/paths/m365-sharepoint-associate/?source=recommendations) <br>
 00 - [SharePoint Modern](https://www.youtube.com/playlist?list=PLiUrl-SQRR7LyehDH9OJNKTHzrAEv0yGd) -  [[Criação de páginas Modernas]]<br>
 00 - [SharePoint Framework, ReactJS](https://www.youtube.com/watch?v=L6KdLjONndM&list=PLGWG_rRY_j4N8pHW9m17m_QnWu79R_8Zr&index=1) <br>
+00 - [Desenvolvendo para SharePoint com SPFx](https://www.udemy.com/course/desenvolvendo-para-sharepoint-com-spfx/?referralCode=26879FEB3B350B408792) - [[TOP]] <br>
 
 00 - [SharePoint Framework(SPFx)](https://www.youtube.com/watch?v=jt41I-2M1SU&list=PLiwjOtI_zamOeNuCjLx2AhXqwS824450M) <br>
 00 - [SharePoint Workflow Developer](https://www.youtube.com/watch?v=FUo-YV-yS_k&list=PLiwjOtI_zamPFCzUs-aXPuofZ3i7C_57r) <br>
