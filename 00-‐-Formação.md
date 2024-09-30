@@ -2,7 +2,9 @@
 
 **Desenvolvimento e Automação**
 
-[Doc Sharepoint Development](https://learn.microsoft.com/en-us/sharepoint/dev/) <br>
+[Doc Sharepoint Development - Geral](https://learn.microsoft.com/en-us/sharepoint/dev/) <br>
+[Doc Sharepoint Development - Tecnica](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/sharepoint-framework-overview) <br>
+
 [Página do Sharepoint Development](https://developer.microsoft.com/en-us/sharepoint) - [[Exemplos de código]]<br>
 [Página SharePoint Designe](https://spdesign.azurewebsites.net/) <br>
 [GitHub Geral](https://github.com/SharePoint) - [[MUITO TOP - MUITOS EXEMPLOS]] <br>
