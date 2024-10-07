@@ -12,6 +12,7 @@
 [SharePoint Framework development tools and libraries compatibility](https://learn.microsoft.com/en-us/sharepoint/dev/spfx/compatibility) - [[TOP]]<br>
 
 Associado a [Formação Office 365](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/1.-0-Forma%C3%A7%C3%A3o--Office-365) <br>
+Associado a [Sharepoint On-line](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/2.0-Forma%C3%A7%C3%A3o-SharePoint-Online) <br>
 Associado a [DEV-REACT](https://github.com/Wanderson304/Dev-React-/wiki/01-Forma%C3%A7%C3%A3o) <br>
 Associado a [SharePoint - Administração](https://github.com/Wanderson304/GSTI-Support-Office-365/wiki/2.0-Forma%C3%A7%C3%A3o-SharePoint-Online) <br>
 Associado a [Microsoft-Grap](https://github.com/Wanderson304/Microsoft-Graph/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
