@@ -13,4 +13,4 @@
 [COMO CRIAR UM BOTÃO NA LISTA DO SHAREPOINT PERSONALIZADO QUE DISPARA UM FLUXO DO POWER AUTOMATE](https://www.youtube.com/watch?v=u764DTH1ZDU) <br>
 [OMO ALTERAR PERMISSÕES DE ITEMS DO SHAREPOINT LIST PELO POWER AUTOMATE - CRIANDO RLS AUTOMATIZADO](https://www.youtube.com/watch?v=T8CdHYTstwQ) <br>
 [COMO RELACIONAR LISTAS NO SHAREPOINT LIST E POR QUE VOCÊ NÃO DEVIA USAR ISSO NO POWER APPS?](https://www.youtube.com/watch?v=rPhBxXwo_L8) <br>
-[Controle de acesso](Como mostrar somente os itens que o usuário criou na lista do SharePoint e Power Apps) <br>
+[Controle de acesso+- a listas do SharePoint](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
