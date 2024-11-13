@@ -33,6 +33,14 @@ Associado a [Microsoft-Grap](https://github.com/Wanderson304/Microsoft-Graph/wik
 02 - [SharePoint Framework SPFx from Zero to Hero | Get Hired](https://www.udemy.com/course/sharepoint-2019-development-from-zero-to-hero/?utm_source=adwords&utm_medium=udemyads&utm_campaign=WebDevelopment_v.PROF_la.EN_cc.BR_ti.8322&campaigntype=Search&portfolio=Brazil&language=EN&product=Course&test=&audience=DSA&topic=&priority=&utm_content=deal4584&utm_term=_._ag_108455848734_._ad_658067503101_._kw__._de_c_._dm__._pl__._ti_dsa-774930032289_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQjw0_WyBhDMARIsAL1Vz8sIHIZPziubZzjnLdUCmf_NHr1favNB8sUWKqtiRnFnTD-pQ_wMF7IaAqwcEALw_wcB&couponCode=2021PM25) <br>
 03 - [Mastering SharePoint Framework SPFx Development](https://www.udemy.com/course/sharepointframeworkspfxdevelopment/) <br>
 
+**API** 
+
+[Doc API SharePoint](https://learn.microsoft.com/en-us/sharepoint/dev/sp-add-ins/sharepoint-net-server-csom-jsom-and-rest-api-index) <br>
+
+[Como enviar solicitações HTTP para o SharePoint API rest passo passo com Power Automate](https://www.youtube.com/watch?v=lShnC_ptRQw&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=12) <br>
+[Trabalhar com o conteúdo do Microsoft Office SharePoint Online usando a Estrutura do SharePoint](https://learn.microsoft.com/pt-br/training/modules/sharepoint-spfx-spcontent/) <br>
+
+
 **Outros**
 
 [SharePoint Framework SPFx - Webparts customizadas, menus, apps SPA e muito mais.](https://www.youtube.com/watch?v=Kuo5O-I1KBk) <br>
