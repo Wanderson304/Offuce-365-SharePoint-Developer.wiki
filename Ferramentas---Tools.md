@@ -5,4 +5,4 @@
 [Infowise solutions](https://www.infowisesolutions.com/) - Plugin de Desenvolvimento <br>
 [Origami Connect](https://www.origamiconnect.com/) - Plugin para Intranet<br>
 [Customize SharePoint List Forms using JSON Formatting](https://www.youtube.com/watch?v=y_bdjMRHVmY) <br>
-[Fabricweb](https://fabricweb.z5.web.core.windows.net/pr-deploy-site/refs/heads/7.0/theming-designer/index.html) - Ferramenta de Customizar tema<br>
+[Fabricweb](https://fabricweb.z5.web.core.windows.net/pr-deploy-site/refs/heads/7.0/theming-designer/index.html) - Ferramenta de Customizar tema - [Tutorial](https://www.youtube.com/watch?v=BzkHmZADmh8&t=843s)<br>
