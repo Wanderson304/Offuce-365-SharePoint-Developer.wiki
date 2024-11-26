@@ -1,5 +1,6 @@
 **API**
 
+[Como enviar solicitações HTTP para o SharePoint API rest passo passo com Power Automate](https://www.youtube.com/watch?v=lShnC_ptRQw&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=12) <br>
 [Complete CRUD operations using REST API in SharePoint Online](https://www.youtube.com/watch?v=V9GZgWkc9o4)<br>
 [Sharepoint Online Rest API Tutorials](https://www.youtube.com/playlist?list=PL0MniIVMkp8cDQSFRgqmPlUVdqz097dXE)<br>
 [SharePoint API CRUD + Upload File Guided Steps using Postman (2022)](https://www.youtube.com/watch?v=aD_WBiyKjd0&t=552s)<br>
