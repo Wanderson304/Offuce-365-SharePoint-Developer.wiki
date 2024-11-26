@@ -14,3 +14,6 @@
 [OMO ALTERAR PERMISSÕES DE ITEMS DO SHAREPOINT LIST PELO POWER AUTOMATE - CRIANDO RLS AUTOMATIZADO](https://www.youtube.com/watch?v=T8CdHYTstwQ) <br>
 [COMO RELACIONAR LISTAS NO SHAREPOINT LIST E POR QUE VOCÊ NÃO DEVIA USAR ISSO NO POWER APPS?](https://www.youtube.com/watch?v=rPhBxXwo_L8) <br>
 [Controle de acesso+- a listas do SharePoint](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
+
+[Como exportar lista do SharePoint e como importar uma lista do SharePoint em outro site ou empresa](https://www.youtube.com/watch?v=jdGooRnTY4E&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=13) <br>
+[MÉTODO PARA EXPORTAR A LISTA DO SHAREPOINT PARA EXCEL EM SEGUNDOS PELO AUTOMATE](https://www.youtube.com/watch?v=1XaQm0mjohg&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=15) <br>
