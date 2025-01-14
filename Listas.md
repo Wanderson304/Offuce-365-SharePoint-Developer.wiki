@@ -17,4 +17,5 @@
 
 [Como exportar lista do SharePoint e como importar uma lista do SharePoint em outro site ou empresa](https://www.youtube.com/watch?v=jdGooRnTY4E&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=13) - [[TOP]] <br>
 [MÉTODO PARA EXPORTAR A LISTA DO SHAREPOINT PARA EXCEL EM SEGUNDOS PELO AUTOMATE](https://www.youtube.com/watch?v=1XaQm0mjohg&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=15) - [[TOP]] <br>
-[Habilitar a Execução de scripts personalizados no SharePoint]() - [[Em 15:00]] <br>
+[Habilitar a Execução de scripts personalizados no SharePoint](https://www.youtube.com/watch?v=jdGooRnTY4E&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=14) - [[Em 15:00]] - [[Muito importante<br>
+[MÉTODO PARA EXPORTAR E CONECTAR LISTAS DO SHAREPOINT PARA EXCEL ](https://www.youtube.com/watch?v=1XaQm0mjohg&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=14) <br>
