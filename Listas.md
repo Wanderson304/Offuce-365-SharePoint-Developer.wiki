@@ -4,6 +4,12 @@
 [Doc Dados e listas do Microsoft Office SharePoint Online](https://support.microsoft.com/pt-br/office/dados-e-listas-do-microsoft-office-sharepoint-online-647a1fba-e144-4755-85e8-1f3cc0eaf2a8#ID0EAABAAA=Manage&ID0EBBD=Data_&_list_basics) <br>
 [Doc Exemplos de fórmulas comuns em listas](https://support.microsoft.com/pt-br/office/exemplos-de-f%C3%B3rmulas-comuns-em-listas-d81f5f21-2b4e-45ce-b170-bf7ebf6988b3) <br>
 
+[SharePoint - Criar Listas](https://www.youtube.com/watch?v=UHOONumFseM) <br>
+[SHAREPOINT: COMO VISUALIZAR OS ITENS DE UMA LISTA EM UM CALENDÁRIO](https://www.youtube.com/watch?v=WYi9JbZNw_8) <br>
+[Como criar LISTAS DO SHAREPOINT a partir do EXCEL](https://www.youtube.com/watch?v=-VjJoCl4mso) <br>
+[Aprenda como usar o Microsoft Lists e como usar Listas do Sharepoint - Tutorial Completo](https://www.youtube.com/watch?v=ON16fsF2AJ0) <br>
+[Trabalhando com anexos em listas e bibliotecas no SharePoint | Power Automate | Power Apps](https://www.youtube.com/watch?v=_5i_3DIoyt0) <br>
+
 [Como remover a coluna de título da lista](https://www.sharepointdiary.com/2019/05/sharepoint-online-remove-title-column-from-list.html#:~:text=Click%20on%20the%20Title%20column,%E2%80%9CTitle%E2%80%9D%20and%20click%20Apply.) - [[TOP]]<br> 
 [How to Create Calculated Columns on a SharePoint List](https://www.youtube.com/watch?v=trMAr0KvsFk) <br>
 [MICROSOFT LISTS - 10 UTILIDADES PRÁTICAS PARA SUA EMPRESA](https://www.youtube.com/watch?v=3ukz79a0HIw&list=PLsXfAqHIFAwX6C_SgGKb3X68Jx3Ko82Wq&index=28) <br>
