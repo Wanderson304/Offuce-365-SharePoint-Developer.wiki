@@ -21,6 +21,7 @@
 [COMO RELACIONAR LISTAS NO SHAREPOINT LIST E POR QUE VOCÊ NÃO DEVIA USAR ISSO NO POWER APPS?](https://www.youtube.com/watch?v=rPhBxXwo_L8) <br>
 [Controle de acesso+- a listas do SharePoint](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
 [Ver apenas itens da lista que o user tem acesso](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
+[COMO OCULTAR A LISTA DO SHAREPOINT E USAR LISTA APENAS NO POWER APPS COM NIVEIS DE SEGURANÇA](https://www.youtube.com/watch?v=a_87QXB6PkI&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=16) - [[TOP]]<br>
 
 [Como exportar lista do SharePoint e como importar uma lista do SharePoint em outro site ou empresa](https://www.youtube.com/watch?v=jdGooRnTY4E&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=13) - [[TOP]] <br>
 [MÉTODO PARA EXPORTAR A LISTA DO SHAREPOINT PARA EXCEL EM SEGUNDOS PELO AUTOMATE](https://www.youtube.com/watch?v=1XaQm0mjohg&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=15) - [[TOP]] <br>
