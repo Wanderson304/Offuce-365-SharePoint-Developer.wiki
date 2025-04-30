@@ -19,6 +19,7 @@
 [COMO CRIAR UM BOTÃO NA LISTA DO SHAREPOINT PERSONALIZADO QUE DISPARA UM FLUXO DO POWER AUTOMATE](https://www.youtube.com/watch?v=u764DTH1ZDU) <br>
 [OMO ALTERAR PERMISSÕES DE ITEMS DO SHAREPOINT LIST PELO POWER AUTOMATE - CRIANDO RLS AUTOMATIZADO](https://www.youtube.com/watch?v=T8CdHYTstwQ) <br>
 [COMO RELACIONAR LISTAS NO SHAREPOINT LIST E POR QUE VOCÊ NÃO DEVIA USAR ISSO NO POWER APPS?](https://www.youtube.com/watch?v=rPhBxXwo_L8) <br>
+[COMO LER COLUNA DE IMAGEM NO SHAREPOINT LIST E ENVIAR POR E MAIL NO POWER AUTOMATE PASSO A PASSO](https://www.youtube.com/watch?v=Mq0TQa_1CMc&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=18) <br>
 
 [Como exportar lista do SharePoint e como importar uma lista do SharePoint em outro site ou empresa](https://www.youtube.com/watch?v=jdGooRnTY4E&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=13) - [[TOP]] <br>
 [MÉTODO PARA EXPORTAR A LISTA DO SHAREPOINT PARA EXCEL EM SEGUNDOS PELO AUTOMATE](https://www.youtube.com/watch?v=1XaQm0mjohg&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=15) - [[TOP]] <br>
