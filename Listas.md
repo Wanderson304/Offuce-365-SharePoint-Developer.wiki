@@ -19,11 +19,12 @@
 [COMO CRIAR UM BOTÃO NA LISTA DO SHAREPOINT PERSONALIZADO QUE DISPARA UM FLUXO DO POWER AUTOMATE](https://www.youtube.com/watch?v=u764DTH1ZDU) <br>
 [OMO ALTERAR PERMISSÕES DE ITEMS DO SHAREPOINT LIST PELO POWER AUTOMATE - CRIANDO RLS AUTOMATIZADO](https://www.youtube.com/watch?v=T8CdHYTstwQ) <br>
 [COMO RELACIONAR LISTAS NO SHAREPOINT LIST E POR QUE VOCÊ NÃO DEVIA USAR ISSO NO POWER APPS?](https://www.youtube.com/watch?v=rPhBxXwo_L8) <br>
-[Controle de acesso+- a listas do SharePoint](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
-[Ver apenas itens da lista que o user tem acesso](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
-[COMO OCULTAR A LISTA DO SHAREPOINT E USAR LISTA APENAS NO POWER APPS COM NIVEIS DE SEGURANÇA](https://www.youtube.com/watch?v=a_87QXB6PkI&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=16) - [[TOP]]<br>
 
 [Como exportar lista do SharePoint e como importar uma lista do SharePoint em outro site ou empresa](https://www.youtube.com/watch?v=jdGooRnTY4E&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=13) - [[TOP]] <br>
 [MÉTODO PARA EXPORTAR A LISTA DO SHAREPOINT PARA EXCEL EM SEGUNDOS PELO AUTOMATE](https://www.youtube.com/watch?v=1XaQm0mjohg&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=15) - [[TOP]] <br>
 [Habilitar a Execução de scripts personalizados no SharePoint](https://www.youtube.com/watch?v=jdGooRnTY4E&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=14) - [[Em 15:00]] - [[Muito importante]]<br>
 [MÉTODO PARA EXPORTAR E CONECTAR LISTAS DO SHAREPOINT PARA EXCEL ](https://www.youtube.com/watch?v=1XaQm0mjohg&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=14) <br>
+
+[Controle de acesso+- a listas do SharePoint](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
+[Ver apenas itens da lista que o user tem acesso](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
+[COMO OCULTAR A LISTA DO SHAREPOINT E USAR LISTA APENAS NO POWER APPS COM NIVEIS DE SEGURANÇA](https://www.youtube.com/watch?v=a_87QXB6PkI&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=16) - [[TOP]]<br>
