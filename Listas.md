@@ -27,6 +27,9 @@
 [Habilitar a Execução de scripts personalizados no SharePoint](https://www.youtube.com/watch?v=jdGooRnTY4E&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=14) - [[Em 15:00]] - [[Muito importante]]<br>
 [MÉTODO PARA EXPORTAR E CONECTAR LISTAS DO SHAREPOINT PARA EXCEL ](https://www.youtube.com/watch?v=1XaQm0mjohg&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=14) <br>
 
+**Controle de acesso**
+
 [Controle de acesso+- a listas do SharePoint](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
 [Ver apenas itens da lista que o user tem acesso](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
 [COMO OCULTAR A LISTA DO SHAREPOINT E USAR LISTA APENAS NO POWER APPS COM NIVEIS DE SEGURANÇA](https://www.youtube.com/watch?v=a_87QXB6PkI&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=16) - [[TOP]]<br>
+[COMO FUNCIONA OS NÍVEIS DE SEGURANÇA NO SHAREPOINT E LISTAS CRIANDO TABELA DE LEITURA PARA POWER A](https://www.youtube.com/watch?v=rwZcXfopMck&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=27) <br>
