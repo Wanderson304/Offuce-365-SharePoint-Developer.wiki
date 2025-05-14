@@ -39,3 +39,4 @@
 [Doc  formatação de colunas para personalizar o SharePoint](https://learn.microsoft.com/pt-br/sharepoint/dev/declarative-customization/column-formatting) <br>
 
 [COMO CRIAR FORMATAÇÕES CONDICIONAIS AVANÇADAS NAS LISTAS DO SHAREPOINT - customRowAction e setValue](https://www.youtube.com/watch?v=SsLrbWh1jkI&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=30) <br>
+[COMO CRIAR UM BOTÃO NA LISTA DO SHAREPOINT PERSONALIZADO QUE DISPARA UM FLUXO DO POWER AUTOMATE](https://www.youtube.com/watch?v=u764DTH1ZDU&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=31) <br>
