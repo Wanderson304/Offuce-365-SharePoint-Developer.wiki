@@ -21,7 +21,7 @@ Associado a [Microsoft-Grap](https://github.com/Wanderson304/Microsoft-Graph/wik
 
 00 - [SharePoint Framework - SPFx - WebPart com ReactJS](https://www.youtube.com/watch?v=mx6GUYVRQ1Y) - OK<br>
 00 - [SharePoint Framework Tutorials](https://www.youtube.com/watch?v=WxdPb5vLRS4&list=PLGWG_rRY_j4OEE2JXIuB2UndePRR3AHsy) - OK<br>
-00 - [Step By Step SPFx Development](https://www.youtube.com/playlist?list=PLpoANyiDUFjnu4Uqw12PQJbczOTs0u4_Z) - ... <br>
+00 - [Estender o Microsoft SharePoint – Associado](https://learn.microsoft.com/pt-br/training/paths/m365-sharepoint-associate/) - ... <br>
 00 - [Extend Microsoft SharePoint – Associate](https://learn.microsoft.com/en-us/training/paths/m365-sharepoint-associate/?source=recommendations) <br>
 00 - [SharePoint Modern](https://www.youtube.com/playlist?list=PLiUrl-SQRR7LyehDH9OJNKTHzrAEv0yGd) -  [[Criação de páginas Modernas]]<br>
 00 - [SharePoint Framework, ReactJS](https://www.youtube.com/watch?v=L6KdLjONndM&list=PLGWG_rRY_j4N8pHW9m17m_QnWu79R_8Zr&index=1) <br>
