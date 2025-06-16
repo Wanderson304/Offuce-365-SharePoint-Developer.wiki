@@ -35,6 +35,7 @@
 [Ver apenas itens da lista que o user tem acesso](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]]<br>
 [COMO OCULTAR A LISTA DO SHAREPOINT E USAR LISTA APENAS NO POWER APPS COM NIVEIS DE SEGURANÇA](https://www.youtube.com/watch?v=a_87QXB6PkI&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=16) - [[TOP]]<br>
 [COMO FUNCIONA OS NÍVEIS DE SEGURANÇA NO SHAREPOINT E LISTAS CRIANDO TABELA DE LEITURA PARA POWER A](https://www.youtube.com/watch?v=rwZcXfopMck&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=27) <br>
+[Gerar ID sequencial em uma lista](https://www.linkedin.com/pulse/sharepoint-2-coluna-calculada-obtendo-o-id-do-item-jackson/) <br>
 
 **Formatação**
 
