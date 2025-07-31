@@ -29,6 +29,13 @@
 [Habilitar a Execução de scripts personalizados no SharePoint](https://www.youtube.com/watch?v=jdGooRnTY4E&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=14) - [[Em 15:00]] - [[Muito importante]]<br>
 [MÉTODO PARA EXPORTAR E CONECTAR LISTAS DO SHAREPOINT PARA EXCEL ](https://www.youtube.com/watch?v=1XaQm0mjohg&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=14) <br>
 
+**FORMULAS**
+
+[Doc Fórmulas de Campo Calculado - Listas do SharePoint](https://learn.microsoft.com/en-us/previous-versions/office/developer/sharepoint-2010/bb862071(v=office.14)?redirectedfrom=MSDN) <br>
+
+[Introdução às fórmulas e funções do SharePoint](https://support.microsoft.com/pt-br/office/introdu%C3%A7%C3%A3o-%C3%A0s-f%C3%B3rmulas-e-fun%C3%A7%C3%B5es-do-sharepoint-94e1b4cc-cd1c-49c2-80ec-90c9b9591f47) <br>
+[Exemplos de fórmulas comuns em listas](https://support.microsoft.com/pt-br/office/exemplos-de-f%C3%B3rmulas-comuns-em-listas-d81f5f21-2b4e-45ce-b170-bf7ebf6988b3)<br>
+
 **Controle de acesso**
 
 [Controle de acesso+- a listas do SharePoint](https://www.youtube.com/watch?v=ki6wa9Y4g10&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=8) - [[TOP]] <br>
