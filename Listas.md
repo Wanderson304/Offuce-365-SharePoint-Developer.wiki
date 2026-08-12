@@ -51,3 +51,4 @@
 [Formatação de colunas em listas do Sharepoint](https://www.youtube.com/watch?v=9CRRx1Jt6oA&list=PLd0siKSQoTwwrU82WzSpw6za2Fry3fou5) - [[TOP]] <br>
 [COMO CRIAR FORMATAÇÕES CONDICIONAIS AVANÇADAS NAS LISTAS DO SHAREPOINT - customRowAction e setValue](https://www.youtube.com/watch?v=SsLrbWh1jkI&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=30) <br>
 [COMO CRIAR UM BOTÃO NA LISTA DO SHAREPOINT PERSONALIZADO QUE DISPARA UM FLUXO DO POWER AUTOMATE](https://www.youtube.com/watch?v=u764DTH1ZDU&list=PLmOO8X35BgB3jQuuylfezavKGMsOnbqUL&index=31) <br>
+[Exemplo de formatação com 3 cores baseado em se](https://chatgpt.com/c/6a7c0efb-bcf8-83e9-8450-153e0f945607) <br>
