@@ -56,4 +56,5 @@
 
 **anotações**
 
-Formula para criar protocolo: ="REQ-"&TEXTO(HOJE();"AAAAMMDD")&"-"&TEXTO(ID;"00") <br> 
+Formula para criar protocolo ano/mes/dia: ="REQ-"&TEXTO(HOJE();"AAAAMMDD")&"-"&TEXTO(ID;"00") <br> 
+Formula para criar protocolo dia/mes/ano: ="REQ-"&TEXTO(DIA(HOJE());"00")&TEXTO(MÊS(HOJE());"00")&TEXTO(ANO(HOJE());"0000")&"-"&TEXTO(ID;"00")
